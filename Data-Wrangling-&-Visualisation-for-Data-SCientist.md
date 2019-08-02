@@ -16,4 +16,16 @@ Revision: Concept of python iterator
 6. Parsing HTML
 7. JSON parsing
 8. Connecting with Twitter
- 
+
+### Essential NumPy
+
+### Loading data into DataFrame 
+
+### Data Cleaning
+
+### Shaping & Structuring 
+
+### Manipulation of Text Data
+
+### Storing cleaned data for Data Analysis 
+
