@@ -17,11 +17,10 @@ Revision: Concept of python iterator
 7. JSON parsing
 8. Connecting with Twitter
 
-### Essential NumPy
-
-### Loading data into DataFrame 
+### Fundamentals of NumPy & Pandas
 
 ### Data Cleaning
+* 5 Projects
 
 ### Shaping & Structuring 
 
